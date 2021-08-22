@@ -1,5 +1,5 @@
 
-``print("Start Test Case")`
+`print("Start Test Case")`
 
 `print("Test Case 0")`
 
@@ -13,7 +13,7 @@
 
 `msg = "hello, python world!"`
 
-`print(msg)``
+`print(msg)`
 
 ***
 
