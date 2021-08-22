@@ -9,10 +9,10 @@ print(msg)
 
 ***
 
-Start Test Case
-Test Case 0
-hello, python world!
-hello, python world!
-hello, python world!
-hello, python world!
+Start Test Case  
+Test Case 0  
+hello, python world!  
+hello, python world!  
+hello, python world!  
+hello, python world!  
 # python
